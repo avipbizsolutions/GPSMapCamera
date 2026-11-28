@@ -19,7 +19,7 @@
     <string name="tool_serials">Serial Scanner</string>
     <string name="tool_serials_sub">Barcodes &amp; panel serial numbers</string>
     <string name="tool_photos">My Photos &amp; Videos</string>
-    <string name="tool_photos_sub">View, share or delete your GPS photos</string>
+    <string name="tool_photos_sub">View, share or delete</string>
     <string name="home_section_avip">From AVIP Solar</string>
     <string name="bsc_title">Bihar Solar Circle</string>
     <string name="bsc_subtitle">Bihar\'s network of solar vendors &amp; installers · Connect · Collaborate · Grow</string>
@@ -224,7 +224,7 @@ Tap “+ New list” to start scanning.</string>
     <string name="tool_shadow">Shadow Checker</string>
     <string name="tool_shadow_sub">Sun path on camera – spot shade</string>
     <string name="tool_cable">Cable &amp; String Sizing</string>
-    <string name="tool_cable_sub">Cable size, voltage drop, panels per string</string>
+    <string name="tool_cable_sub">Cable size, drop &amp; string</string>
     <string name="calc_intro">Enter the customer’s monthly units. The size, savings, subsidy and payback update as you type.</string>
     <string name="calc_customer_hint">Customer name (for the PDF)</string>
     <string name="calc_section_use">Electricity use</string>
@@ -294,4 +294,8 @@ Tap “+ New list” to start scanning.</string>
     <string name="string_no_fit">does not fit – check values</string>
     <string name="string_parallel">Strings in parallel per MPPT</string>
     <string name="string_current_high">panel current too high</string>
+    <string name="home_cat_site">Site Work</string>
+    <string name="home_cat_site_sub">Capture, scan and keep proof at the site</string>
+    <string name="home_cat_design">Sales &amp; Design</string>
+    <string name="home_cat_design_sub">Size, check and plan the system</string>
 </resources>

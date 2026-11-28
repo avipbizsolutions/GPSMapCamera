@@ -69,11 +69,20 @@
                 android:textStyle="bold" />
         </LinearLayout>
 
-        <!-- Tools, two per row -->
+        <!-- Category 1: on-site work (capture & records) -->
+        <TextView
+            style="@style/ToolSection"
+            android:layout_marginTop="22dp"
+            android:text="@string/home_cat_site" />
+
+        <TextView
+            style="@style/ToolSectionSub"
+            android:text="@string/home_cat_site_sub" />
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
+            android:layout_marginTop="10dp"
             android:orientation="horizontal">
 
             <LinearLayout
@@ -96,22 +105,22 @@
             </LinearLayout>
 
             <LinearLayout
-                android:id="@+id/toolTilt"
+                android:id="@+id/toolSerials"
                 style="@style/ToolCard"
                 android:layout_marginStart="6dp">
 
                 <ImageView
                     style="@style/ToolIcon"
-                    android:background="@drawable/tool_icon_bg_tilt"
-                    android:src="@drawable/ic_tool_tilt" />
+                    android:background="@drawable/tool_icon_bg_barcode"
+                    android:src="@drawable/ic_tool_barcode" />
 
                 <TextView
                     style="@style/ToolTitle"
-                    android:text="@string/tool_tilt" />
+                    android:text="@string/tool_serials" />
 
                 <TextView
                     style="@style/ToolSubtitle"
-                    android:text="@string/tool_tilt_sub" />
+                    android:text="@string/tool_serials_sub" />
             </LinearLayout>
         </LinearLayout>
 
@@ -141,30 +150,39 @@
             </LinearLayout>
 
             <LinearLayout
-                android:id="@+id/toolSerials"
+                android:id="@+id/toolPhotos"
                 style="@style/ToolCard"
                 android:layout_marginStart="6dp">
 
                 <ImageView
                     style="@style/ToolIcon"
-                    android:background="@drawable/tool_icon_bg_barcode"
-                    android:src="@drawable/ic_tool_barcode" />
+                    android:background="@drawable/tool_icon_bg_photos"
+                    android:src="@drawable/ic_gallery" />
 
                 <TextView
                     style="@style/ToolTitle"
-                    android:text="@string/tool_serials" />
+                    android:text="@string/tool_photos" />
 
                 <TextView
                     style="@style/ToolSubtitle"
-                    android:text="@string/tool_serials_sub" />
+                    android:text="@string/tool_photos_sub" />
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Sales & EPC tools -->
+        <!-- Category 2: sales & system design (plan & calculate) -->
+        <TextView
+            style="@style/ToolSection"
+            android:layout_marginTop="26dp"
+            android:text="@string/home_cat_design" />
+
+        <TextView
+            style="@style/ToolSectionSub"
+            android:text="@string/home_cat_design_sub" />
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
+            android:layout_marginTop="10dp"
             android:orientation="horizontal">
 
             <LinearLayout
@@ -207,69 +225,47 @@
         </LinearLayout>
 
         <LinearLayout
-            android:id="@+id/toolCable"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:background="@drawable/tool_card"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:padding="16dp">
-
-            <ImageView
-                style="@style/ToolIcon"
-                android:background="@drawable/tool_icon_bg_cable"
-                android:src="@drawable/ic_tool_cable" />
+            android:orientation="horizontal">
 
             <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="14dp"
-                android:layout_weight="1"
-                android:orientation="vertical">
+                android:id="@+id/toolTilt"
+                style="@style/ToolCard"
+                android:layout_marginEnd="6dp">
+
+                <ImageView
+                    style="@style/ToolIcon"
+                    android:background="@drawable/tool_icon_bg_tilt"
+                    android:src="@drawable/ic_tool_tilt" />
 
                 <TextView
                     style="@style/ToolTitle"
-                    android:layout_marginTop="0dp"
+                    android:text="@string/tool_tilt" />
+
+                <TextView
+                    style="@style/ToolSubtitle"
+                    android:text="@string/tool_tilt_sub" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/toolCable"
+                style="@style/ToolCard"
+                android:layout_marginStart="6dp">
+
+                <ImageView
+                    style="@style/ToolIcon"
+                    android:background="@drawable/tool_icon_bg_cable"
+                    android:src="@drawable/ic_tool_cable" />
+
+                <TextView
+                    style="@style/ToolTitle"
                     android:text="@string/tool_cable" />
 
                 <TextView
                     style="@style/ToolSubtitle"
                     android:text="@string/tool_cable_sub" />
-            </LinearLayout>
-        </LinearLayout>
-
-        <!-- My photos & videos, full width -->
-        <LinearLayout
-            android:id="@+id/toolPhotos"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:background="@drawable/tool_card"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:padding="16dp">
-
-            <ImageView
-                style="@style/ToolIcon"
-                android:background="@drawable/tool_icon_bg_photos"
-                android:src="@drawable/ic_gallery" />
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="14dp"
-                android:layout_weight="1"
-                android:orientation="vertical">
-
-                <TextView
-                    style="@style/ToolTitle"
-                    android:layout_marginTop="0dp"
-                    android:text="@string/tool_photos" />
-
-                <TextView
-                    style="@style/ToolSubtitle"
-                    android:text="@string/tool_photos_sub" />
             </LinearLayout>
         </LinearLayout>
 

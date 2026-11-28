@@ -16,7 +16,7 @@
     <string name="tool_serials">Serial Scanner</string>
     <string name="tool_serials_sub">Barcode और Panel के Serial Number</string>
     <string name="tool_photos">मेरी Photos और Videos</string>
-    <string name="tool_photos_sub">अपनी GPS Photos देखें, शेयर करें या हटाएँ</string>
+    <string name="tool_photos_sub">देखें, शेयर करें या हटाएँ</string>
     <string name="home_section_avip">AVIP Solar की ओर से</string>
     <string name="bsc_title">Bihar Solar Circle</string>
     <string name="bsc_subtitle">बिहार के Solar Vendors और Installers का नेटवर्क · जुड़ें · साथ काम करें · आगे बढ़ें</string>
@@ -204,7 +204,7 @@
     <string name="tool_shadow">Shadow Checker</string>
     <string name="tool_shadow_sub">Camera पर सूरज का रास्ता – छाया देखें</string>
     <string name="tool_cable">Cable और String Sizing</string>
-    <string name="tool_cable_sub">Cable Size, Voltage Drop, प्रति String Panels</string>
+    <string name="tool_cable_sub">Cable Size, Drop और String</string>
     <string name="calc_intro">ग्राहक की महीने की Units डालें। Size, बचत, Subsidy और Payback अपने आप बदलेंगे।</string>
     <string name="calc_customer_hint">ग्राहक का नाम (PDF के लिए)</string>
     <string name="calc_section_use">बिजली खपत</string>
@@ -274,4 +274,8 @@
     <string name="string_no_fit">फिट नहीं – मान जाँचें</string>
     <string name="string_parallel">प्रति MPPT Parallel Strings</string>
     <string name="string_current_high">Panel Current ज़्यादा</string>
+    <string name="home_cat_site">साइट का काम</string>
+    <string name="home_cat_site_sub">साइट पर Photo, Scan और सबूत</string>
+    <string name="home_cat_design">Sales और Design</string>
+    <string name="home_cat_design_sub">System का Size, जाँच और योजना</string>
 </resources>
