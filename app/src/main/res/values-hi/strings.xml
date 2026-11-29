@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Hindi interface. Technical words (GPS, Panel, PDF, Serial Number…) stay in English. -->
 <resources>
-    <string name="tagline">GPS Camera · Tilt · Doc और Serial Scanner</string>
+    <string name="tagline">Solar field tools · मुफ़्त और तेज़</string>
     <string name="version_label">Version %1$s</string>
     <string name="developed_by">द्वारा विकसित</string>
     <string name="company_tagline">आपकी सभी Solar ज़रूरतों का एक ही समाधान</string>
     <string name="contact_label">संपर्क:</string>
-    <string name="home_subtitle">Solar field tools · मुफ़्त · कोई विज्ञापन नहीं</string>
+    <string name="home_subtitle">Solar field tools · मुफ़्त और तेज़</string>
     <string name="tool_camera">GPS Camera</string>
     <string name="tool_camera_sub">Map, पता और समय के साथ Photo व Video</string>
     <string name="tool_tilt">Tilt Meter</string>

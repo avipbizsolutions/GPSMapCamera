@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">SolarSite Pro</string>
-    <string name="tagline">GPS Camera · Tilt · Doc &amp; Serial Scanner</string>
+    <string name="tagline">Solar field tools · Free &amp; Fast</string>
     <string name="version_label">Version %1$s</string>
     <string name="developed_by">Developed by</string>
     <string name="company_name">AVIP Business Solutions LLP</string>
@@ -9,7 +9,7 @@
     <string name="contact_label">Contact:</string>
     <string name="company_phone" translatable="false">9288076289</string>
     <string name="company_phone2" translatable="false">9939476289</string>
-    <string name="home_subtitle">Solar field tools · Free · No ads</string>
+    <string name="home_subtitle">Solar field tools · Free &amp; Fast</string>
     <string name="tool_camera">GPS Camera</string>
     <string name="tool_camera_sub">Photos &amp; videos with map, address &amp; time</string>
     <string name="tool_tilt">Tilt Meter</string>

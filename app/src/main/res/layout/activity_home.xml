@@ -105,22 +105,22 @@
             </LinearLayout>
 
             <LinearLayout
-                android:id="@+id/toolSerials"
+                android:id="@+id/toolPhotos"
                 style="@style/ToolCard"
                 android:layout_marginStart="6dp">
 
                 <ImageView
                     style="@style/ToolIcon"
-                    android:background="@drawable/tool_icon_bg_barcode"
-                    android:src="@drawable/ic_tool_barcode" />
+                    android:background="@drawable/tool_icon_bg_photos"
+                    android:src="@drawable/ic_gallery" />
 
                 <TextView
                     style="@style/ToolTitle"
-                    android:text="@string/tool_serials" />
+                    android:text="@string/tool_photos" />
 
                 <TextView
                     style="@style/ToolSubtitle"
-                    android:text="@string/tool_serials_sub" />
+                    android:text="@string/tool_photos_sub" />
             </LinearLayout>
         </LinearLayout>
 
@@ -150,22 +150,22 @@
             </LinearLayout>
 
             <LinearLayout
-                android:id="@+id/toolPhotos"
+                android:id="@+id/toolSerials"
                 style="@style/ToolCard"
                 android:layout_marginStart="6dp">
 
                 <ImageView
                     style="@style/ToolIcon"
-                    android:background="@drawable/tool_icon_bg_photos"
-                    android:src="@drawable/ic_gallery" />
+                    android:background="@drawable/tool_icon_bg_barcode"
+                    android:src="@drawable/ic_tool_barcode" />
 
                 <TextView
                     style="@style/ToolTitle"
-                    android:text="@string/tool_photos" />
+                    android:text="@string/tool_serials" />
 
                 <TextView
                     style="@style/ToolSubtitle"
-                    android:text="@string/tool_photos_sub" />
+                    android:text="@string/tool_serials_sub" />
             </LinearLayout>
         </LinearLayout>
 
