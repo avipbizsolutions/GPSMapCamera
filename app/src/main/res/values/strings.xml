@@ -18,7 +18,7 @@
     <string name="tool_docs_sub">Multi-page PDF</string>
     <string name="tool_serials">Serial Scanner</string>
     <string name="tool_serials_sub">Barcodes &amp; panel serial numbers</string>
-    <string name="tool_photos">My Photos &amp; Videos</string>
+    <string name="tool_photos">Photos &amp; Videos</string>
     <string name="tool_photos_sub">View, share or delete</string>
     <string name="home_section_avip">From AVIP Business Solutions</string>
     <string name="bsc_title">Bihar Solar Circle</string>
@@ -223,8 +223,8 @@ Tap “+ New list” to start scanning.</string>
     <string name="tool_calc_sub">Size, savings &amp; subsidy from the bill</string>
     <string name="tool_shadow">Shadow Checker</string>
     <string name="tool_shadow_sub">Sun path on camera – spot shade</string>
-    <string name="tool_cable">Cable &amp; String Sizing</string>
-    <string name="tool_cable_sub">Cable size, drop &amp; string</string>
+    <string name="tool_cable">Cable &amp; String</string>
+    <string name="tool_cable_sub">Cable size, drop &amp; panels per string</string>
     <string name="calc_intro">Enter the customer’s monthly units. The size, savings, subsidy and payback update as you type.</string>
     <string name="calc_customer_hint">Customer name (for the PDF)</string>
     <string name="calc_section_use">Electricity use</string>

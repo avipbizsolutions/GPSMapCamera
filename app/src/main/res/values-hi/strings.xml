@@ -15,7 +15,7 @@
     <string name="tool_docs_sub">कई पेज का PDF</string>
     <string name="tool_serials">Serial Scanner</string>
     <string name="tool_serials_sub">Barcode और Panel के Serial Number</string>
-    <string name="tool_photos">मेरी Photos और Videos</string>
+    <string name="tool_photos">Photos और Videos</string>
     <string name="tool_photos_sub">देखें, शेयर करें या हटाएँ</string>
     <string name="home_section_avip">AVIP Business Solutions की ओर से</string>
     <string name="bsc_title">Bihar Solar Circle</string>
@@ -203,7 +203,7 @@
     <string name="tool_calc_sub">बिल से Size, बचत और Subsidy</string>
     <string name="tool_shadow">Shadow Checker</string>
     <string name="tool_shadow_sub">Camera पर सूरज का रास्ता – छाया देखें</string>
-    <string name="tool_cable">Cable और String Sizing</string>
+    <string name="tool_cable">Cable और String</string>
     <string name="tool_cable_sub">Cable Size, Drop और String</string>
     <string name="calc_intro">ग्राहक की महीने की Units डालें। Size, बचत, Subsidy और Payback अपने आप बदलेंगे।</string>
     <string name="calc_customer_hint">ग्राहक का नाम (PDF के लिए)</string>
