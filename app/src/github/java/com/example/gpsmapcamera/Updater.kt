@@ -46,7 +46,7 @@ object Updater {
                     }
                 }
                 if (code == null || url == null) null
-                else ReleaseInfo(code, tag.removePrefix("v"), url, size)
+                else ReleaseInfo(code, tag.removePrefix("v"), url, size, WhatsNew.clean(json.optString("body")))
             }
         } finally {
             conn.disconnect()

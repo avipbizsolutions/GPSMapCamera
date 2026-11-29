@@ -19,4 +19,6 @@ data class ReleaseInfo(
     val versionName: String,
     val apkUrl: String,
     val size: Long,
+    /** "What's new" text of this version (from the release notes). */
+    val notes: String = "",
 )

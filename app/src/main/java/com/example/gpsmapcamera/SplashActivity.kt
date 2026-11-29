@@ -186,7 +186,7 @@ class SplashActivity : AppCompatActivity() {
 
     private suspend fun downloadAndInstall(release: ReleaseInfo) {
         loadingRow.visibility = View.GONE
-        statusText.text = getString(R.string.updating_to, release.versionName)
+        statusText.text = getString(R.string.updating_to, release.versionName) + (release.notes.takeIf { it.isNotBlank() }?.let { "\n\n" + it.lines().take(6).joinToString("\n") } ?: "")
         statusText.visibility = View.VISIBLE
         progressBar.progress = 0
         progressBar.visibility = View.VISIBLE
