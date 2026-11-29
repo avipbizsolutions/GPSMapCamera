@@ -69,10 +69,16 @@ object SerialStore {
 
     /** Adds a serial; returns false if it is already in the list. */
     @Synchronized
+    /** Serial as stored: capitals, no spaces. */
+    fun clean(value: String) = value.trim().uppercase().replace(Regex("\\s+"), "")
+
+    /** Comparison key: ignores case, spaces, dashes, slashes and dots, so "AB-12 34" = "ab1234". */
+    fun key(value: String) = value.uppercase().replace(Regex("[\\s\\-/._]"), "")
+
     fun add(context: Context, id: String, value: String, type: String, photo: String = ""): Boolean {
         val list = get(context, id) ?: return false
-        val v = value.trim()
-        if (v.isEmpty() || list.items.any { it.value.equals(v, ignoreCase = true) }) return false
+        val v = clean(value)
+        if (v.isEmpty() || list.items.any { key(it.value) == key(v) }) return false
         list.items.add(SerialItem(v, type, System.currentTimeMillis(), photo))
         save(context)
         return true
@@ -80,7 +86,7 @@ object SerialStore {
 
     @Synchronized
     fun contains(context: Context, id: String, value: String): Boolean =
-        get(context, id)?.items?.any { it.value.equals(value.trim(), ignoreCase = true) } == true
+        get(context, id)?.items?.any { key(it.value) == key(value) } == true
 
     @Synchronized
     fun remove(context: Context, id: String, value: String) {
@@ -133,7 +139,9 @@ object SerialStore {
                     val ia = o.optJSONArray("items") ?: JSONArray()
                     for (j in 0 until ia.length()) {
                         val it = ia.getJSONObject(j)
-                        items += SerialItem(it.getString("v"), it.optString("t"), it.optLong("ts"), it.optString("p"))
+                        val item = SerialItem(it.getString("v"), it.optString("t"), it.optLong("ts"), it.optString("p"))
+                        // Older lists could hold the same serial twice: keep only the first.
+                        if (items.none { old -> key(old.value) == key(item.value) }) items += item
                     }
                     lists += SerialList(o.getString("id"), o.getString("name"), o.optLong("created"), items)
                 }

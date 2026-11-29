@@ -298,4 +298,6 @@ Tap “+ New list” to start scanning.</string>
     <string name="home_cat_site_sub">Capture, scan and keep proof at the site</string>
     <string name="home_cat_design">Sales &amp; Design</string>
     <string name="home_cat_design_sub">Size, check and plan the system</string>
+    <string name="serial_name_required">Enter the customer or site name (at least 3 letters)</string>
+    <string name="serial_name_exists">A list with this name already exists – add a place or date</string>
 </resources>

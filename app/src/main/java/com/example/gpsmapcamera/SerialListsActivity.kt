@@ -54,18 +54,24 @@ class SerialListsActivity : AppCompatActivity() {
             setPadding(pad, pad / 2, pad, 0)
             addView(input)
         }
-        AlertDialog.Builder(this)
+        val dialog = AlertDialog.Builder(this)
             .setTitle(R.string.serial_new_list)
             .setView(box)
-            .setPositiveButton(R.string.serial_start) { _, _ ->
-                val name = input.text.toString().trim().ifEmpty {
-                    "Site " + SimpleDateFormat("dd-MM-yyyy HH:mm", Locale.US).format(Date())
-                }
-                val list = SerialStore.create(this, name)
-                openList(list.id)
-            }
+            .setPositiveButton(R.string.serial_start, null) // checked below, so an empty name keeps the box open
             .setNegativeButton(R.string.cancel, null)
             .show()
+        dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
+            val name = input.text.toString().trim().replace(Regex("\\s+"), " ")
+            when {
+                name.length < 3 -> input.error = getString(R.string.serial_name_required)
+                SerialStore.all(this).any { it.name.equals(name, ignoreCase = true) } ->
+                    input.error = getString(R.string.serial_name_exists)
+                else -> {
+                    dialog.dismiss()
+                    openList(SerialStore.create(this, name).id)
+                }
+            }
+        }
         input.requestFocus()
     }
 

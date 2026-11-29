@@ -278,4 +278,6 @@
     <string name="home_cat_site_sub">साइट पर Photo, Scan और सबूत</string>
     <string name="home_cat_design">Sales और Design</string>
     <string name="home_cat_design_sub">System का Size, जाँच और योजना</string>
+    <string name="serial_name_required">ग्राहक या Site का नाम लिखें (कम से कम 3 अक्षर)</string>
+    <string name="serial_name_exists">इस नाम की List पहले से है – जगह या तारीख जोड़ें</string>
 </resources>

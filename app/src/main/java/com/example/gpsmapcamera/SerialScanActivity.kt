@@ -397,9 +397,17 @@ class SerialScanActivity : AppCompatActivity() {
             .setPositiveButton(R.string.serial_add_selected) { _, _ ->
                 var added = 0
                 var last = ""
-                val chosen = rows.mapNotNull { r ->
-                    val v = r.edit.text.toString().trim().uppercase()
-                    if (r.check.isChecked && v.isNotEmpty() && !SerialStore.contains(this, listId, v)) v to r.type else null
+                val repeated = ArrayList<String>()
+                val chosen = ArrayList<Pair<String, String>>()
+                for (r in rows) {
+                    val v = SerialStore.clean(r.edit.text.toString())
+                    if (!r.check.isChecked || v.isEmpty()) continue
+                    // Same serial already in the list, or ticked twice here: skip it.
+                    if (SerialStore.contains(this, listId, v) || chosen.any { SerialStore.key(it.first) == SerialStore.key(v) }) {
+                        repeated += v
+                    } else {
+                        chosen += v to r.type
+                    }
                 }
                 // Keep the label photo with the serials read from it, for cross-checking later.
                 val photo = if (chosen.isEmpty()) "" else SerialStore.savePhoto(this, listId, bitmap)
@@ -414,6 +422,15 @@ class SerialScanActivity : AppCompatActivity() {
                     lastText.setBackgroundResource(R.drawable.rec_background_ok)
                     lastText.visibility = View.VISIBLE
                     refresh()
+                }
+                if (repeated.isNotEmpty()) {
+                    val msg = getString(R.string.serial_already, repeated.joinToString(", "))
+                    Toast.makeText(this, msg, Toast.LENGTH_LONG).show()
+                    if (added == 0) {
+                        lastText.text = msg
+                        lastText.setBackgroundResource(R.drawable.rec_background)
+                        lastText.visibility = View.VISIBLE
+                    }
                 }
             }
             .setNeutralButton(R.string.serial_retake, null)
