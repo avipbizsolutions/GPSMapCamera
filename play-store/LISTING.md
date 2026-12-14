@@ -46,7 +46,7 @@ AVIP Tools puts the everyday field tools of a solar, electrical or construction 
 Everything you capture stays on your phone and is shared only when you choose.
 
 Made by AVIP Business Solutions LLP, Patna – one stop solution for all your solar requirements.
-Contact: 9288076289 | 9939476289 | contact@avipsolar.in
+Contact: 9288076289 | 9939476289 | support@avipsolar.in
 
 **Graphics**
 - App icon: `play-icon-512.png` (512 × 512)
@@ -54,7 +54,7 @@ Contact: 9288076289 | 9939476289 | contact@avipsolar.in
 - Phone screenshots (2–8, take on your phone): home screen; GPS camera with the live stamp; a saved photo with the stamp; Tilt Meter on a roof/panel; Document Scanner with saved PDFs; Serial Scanner with a list of scanned serials.
 
 **Category:** Tools  **Tags:** Camera, Productivity, Tools
-**Contact details:** email contact@avipsolar.in, phone +91 9288076289, website https://avipsolar.in
+**Contact details:** email support@avipsolar.in, phone +91 9288076289, website https://avipsolar.in
 
 ## 2. App content (Policy → App content)
 
@@ -75,7 +75,7 @@ Contact: 9288076289 | 9939476289 | contact@avipsolar.in
 
 - Does your app collect or share any of the required user data types? **Yes**
 - Is all user data encrypted in transit? **Yes**
-- Do you provide a way for users to request that their data be deleted? **Yes** – via the privacy policy (email contact@avipsolar.in or call 9288076289)
+- Do you provide a way for users to request that their data be deleted? **Yes** – via the privacy policy (email support@avipsolar.in or call 9288076289)
 
 | Data type | Collected | Shared | Optional? | Purposes |
 |---|---|---|---|---|
