@@ -1,21 +1,21 @@
-# AVIP Tools – Google Play listing and submission guide
+# SolarSite Pro – Google Play listing and submission guide
 
 App ID on Google Play: **in.avipsolar.tools** (permanent – cannot be changed after the first upload)
-Privacy policy URL: **https://avipbizsolutions.github.io/GPSMapCamera/privacy.html**
-(AVIP Tools was previously called AVIP GPSCam. The link version keeps its old ID so existing users update automatically.)
+Privacy policy URL: **https://erp.avipsolar.in/legal/solarsite-pro/privacy**
+(SolarSite Pro was previously called AVIP Tools and AVIP GPSCam. The link version keeps its old ID so existing users update automatically.)
 
 ## 1. Store listing (Grow → Store presence → Main store listing)
 
-**App name** (max 30): `AVIP Tools: GPS Cam & Scanner`
+**App name** (max 30): `SolarSite Pro: Solar Tools`
 
 **Short description** (max 80):
-`GPS map camera, tilt meter, PDF scanner & serial number scanner. Free, no ads.`
+`GPS camera, tilt meter, solar calculator, shadow check, scanners. Free, no ads.`
 
 **Full description:**
 
-AVIP Tools puts the everyday field tools of a solar, electrical or construction team into one free app: a GPS map camera, a tilt meter, a multi-page document scanner and a barcode / serial number scanner.
+SolarSite Pro puts the everyday tools of a solar installer, dealer or site engineer into one free app: a GPS map camera, a tilt meter, a solar calculator, a shadow checker, cable and string sizing, a multi-page document scanner and a barcode / serial number scanner.
 
-**Why AVIP Tools**
+**Why SolarSite Pro**
 • 100% free – no charges, ever
 • No ads – nothing to skip or close
 • Fast and reliable – opens quickly and finds your location while it loads
@@ -33,9 +33,19 @@ AVIP Tools puts the everyday field tools of a solar, electrical or construction 
 • Bubble level, hold reading, set zero
 • Shows which way the surface faces and the best fixed panel tilt for your location
 
+**Solar Calculator**
+• Enter the electricity bill and get the right system size, yearly savings and payback
+• Shows PM Surya Ghar and Bihar subsidy; share the result as a PDF
+
+**Shadow Checker**
+• See the sun's path through the year on the camera view and spot shade from trees and buildings
+
+**Cable & String**
+• Cable size and voltage drop, and how many panels per string for the inverter
+
 **Document Scanner**
 • Scan many pages into one PDF with automatic cropping and clean-up
-• Saved in Documents/AVIP Tools – open, share or delete
+• Saved in Documents/SolarSite Pro – open, share or delete
 
 **Serial Scanner**
 • Make a list per site or customer and scan panel and inverter barcodes / QR codes – each new code is added automatically
@@ -60,7 +70,7 @@ Contact: 9288076289 | 9939476289 | support@avipsolar.in
 
 | Section | Answer |
 |---|---|
-| Privacy policy | https://avipbizsolutions.github.io/GPSMapCamera/privacy.html |
+| Privacy policy | https://erp.avipsolar.in/legal/solarsite-pro/privacy |
 | App access | All functionality is available without special access (registration needs no login – anyone can fill the form) |
 | Ads | No, the app does not contain ads |
 | Content rating | Category: "All other app types" / Utility. Answer **No** to violence, sexual content, language, drugs, gambling, and "users can interact/exchange content"; **No** to sharing location with other users; no purchases. Expected rating: Everyone / 3+ |
@@ -93,8 +103,8 @@ Google ML Kit's own disclosure: https://developers.google.com/ml-kit/android-dat
 
 1. **Play App Signing:** keep Google's default (Google manages the app signing key). Our file `avip-gpscam-upload.jks` is the **upload key** (the name is from before the rename; it is still the right key).
 2. Personal developer account: create a **Closed testing** track first, add at least 12 testers, keep them opted in for 14 days, then apply for production. Organization account: go straight to **Production**.
-3. Upload `AVIP-Tools-play-<version>.aab`. Release notes:
-   `First release of AVIP Tools – GPS map camera, tilt meter, multi-page PDF document scanner and barcode / serial number scanner. Free, no ads.`
+3. Upload `AVIP-Tools-play.aab` from the latest GitHub release. Release notes:
+   `First release of SolarSite Pro – GPS map camera, tilt meter, solar calculator, shadow checker, cable and string sizing, PDF document scanner and serial number scanner. Free, no ads.`
 4. Countries: India (add others if wanted). Price: Free.
 5. Send for review (usually a few days for a new app).
 
