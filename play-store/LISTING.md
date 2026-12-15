@@ -39,7 +39,7 @@ SolarSite Pro puts the everyday tools of a solar installer, dealer or site engin
 
 **EMI Calculator**
 • Loan EMI, interest and total payment for a solar loan
-• EMI after subsidy, and how it compares with the monthly bill saving; share as a PDF
+• How much sooner the loan closes when the subsidy is paid into it, and the EMI against the monthly bill saving; share as a PDF
 
 **Shadow Checker**
 • See the sun's path through the year on the camera view and spot shade from trees and buildings
