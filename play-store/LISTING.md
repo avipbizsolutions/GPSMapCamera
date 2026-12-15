@@ -37,6 +37,10 @@ SolarSite Pro puts the everyday tools of a solar installer, dealer or site engin
 • Enter the electricity bill and get the right system size, yearly savings and payback
 • Shows PM Surya Ghar and Bihar subsidy; share the result as a PDF
 
+**EMI Calculator**
+• Loan EMI, interest and total payment for a solar loan
+• EMI after subsidy, and how it compares with the monthly bill saving; share as a PDF
+
 **Shadow Checker**
 • See the sun's path through the year on the camera view and spot shade from trees and buildings
 

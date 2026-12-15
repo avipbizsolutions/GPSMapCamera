@@ -301,4 +301,30 @@ Tap “+ New list” to start scanning.</string>
     <string name="serial_name_required">Enter the customer or site name (at least 3 letters)</string>
     <string name="serial_name_exists">A list with this name already exists – add a place or date</string>
     <string name="whats_new_title">What’s new in version %1$s</string>
+    <string name="tool_emi">EMI Calculator</string>
+    <string name="tool_emi_sub">Loan EMI against the bill saving</string>
+    <string name="emi_intro">Enter the system cost and loan terms. The EMI, interest and the saving after EMI update as you type.</string>
+    <string name="emi_section_loan">Loan</string>
+    <string name="emi_cost">System cost (₹)</string>
+    <string name="emi_down">Down payment (₹)</string>
+    <string name="emi_rate" formatted="false">Interest rate (% per year)</string>
+    <string name="emi_years">Tenure (years)</string>
+    <string name="emi_section_solar">Subsidy and saving</string>
+    <string name="emi_subsidy">Subsidy paid into the loan (₹, 0 = none)</string>
+    <string name="emi_saving">Bill saving per month (₹, 0 = skip)</string>
+    <string name="emi_section_tenures">EMI for other tenures</string>
+    <string name="emi_r_loan">Loan amount</string>
+    <string name="emi_r_emi">Monthly EMI</string>
+    <string name="emi_r_tenure">Tenure</string>
+    <string name="emi_r_interest">Total interest</string>
+    <string name="emi_r_total">Total payment</string>
+    <string name="emi_r_after_subsidy">EMI after subsidy</string>
+    <string name="emi_r_saving">Bill saving per month</string>
+    <string name="emi_r_left">Left with you after EMI</string>
+    <string name="emi_r_extra">Extra to pay over the saving</string>
+    <string name="emi_n_years">%1$s years</string>
+    <string name="emi_n_months">%1$d months</string>
+    <string name="emi_interest_short">interest %1$s</string>
+    <string name="emi_note">Estimate on a reducing-balance loan; the bank decides the final rate, charges and EMI. EMI after subsidy assumes the subsidy is paid into the loan account and the tenure stays the same.</string>
+    <string name="emi_share_pdf">Share EMI sheet as PDF</string>
 </resources>
