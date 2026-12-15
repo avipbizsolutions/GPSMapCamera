@@ -281,4 +281,32 @@
     <string name="serial_name_required">ग्राहक या Site का नाम लिखें (कम से कम 3 अक्षर)</string>
     <string name="serial_name_exists">इस नाम की List पहले से है – जगह या तारीख जोड़ें</string>
     <string name="whats_new_title">Version %1$s में नया क्या है</string>
+    <string name="tool_emi">EMI Calculator</string>
+    <string name="tool_emi_sub">Loan की EMI, Subsidy और बचत</string>
+    <string name="emi_intro">System की कीमत और Loan की शर्तें भरें। EMI, ब्याज और Subsidy से Loan कितनी जल्दी खत्म होगा, लिखते ही बदलता है।</string>
+    <string name="emi_section_loan">Loan</string>
+    <string name="emi_cost">System की कीमत (₹)</string>
+    <string name="emi_down">Down payment (₹)</string>
+    <string name="emi_rate" formatted="false">ब्याज दर (% सालाना)</string>
+    <string name="emi_years">अवधि (साल)</string>
+    <string name="emi_section_solar">Subsidy और बचत</string>
+    <string name="emi_subsidy">Loan में जमा होने वाली Subsidy (₹, 0 = नहीं)</string>
+    <string name="emi_saving">हर महीने बिल की बचत (₹, 0 = छोड़ें)</string>
+    <string name="emi_section_tenures">दूसरी अवधि पर EMI</string>
+    <string name="emi_r_loan">Loan राशि</string>
+    <string name="emi_r_emi">महीने की EMI</string>
+    <string name="emi_r_tenure">अवधि</string>
+    <string name="emi_r_interest">कुल ब्याज</string>
+    <string name="emi_r_total">कुल भुगतान</string>
+    <string name="emi_r_closes">Subsidy से Loan खत्म होगा</string>
+    <string name="emi_r_sooner">इतना जल्दी</string>
+    <string name="emi_r_interest_saved">ब्याज की बचत</string>
+    <string name="emi_r_saving">हर महीने बिल की बचत</string>
+    <string name="emi_r_left">EMI के बाद आपके पास बचेगा</string>
+    <string name="emi_r_extra">बचत से ऊपर देना होगा</string>
+    <string name="emi_n_years">%1$s साल</string>
+    <string name="emi_n_months">%1$d महीने</string>
+    <string name="emi_interest_short">ब्याज %1$s</string>
+    <string name="emi_note">यह अनुमान घटते बैलेंस वाले Loan पर है; अंतिम दर, शुल्क और EMI बैंक तय करता है। Subsidy Loan खाते में जमा होने पर EMI वही रहती है और Loan की अवधि कम हो जाती है।</string>
+    <string name="emi_share_pdf">EMI sheet PDF में भेजें</string>
 </resources>
