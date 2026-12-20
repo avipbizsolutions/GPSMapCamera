@@ -250,6 +250,15 @@
                 android:contentDescription="@null"
                 android:padding="7dp"
                 android:src="@drawable/ic_tool_cable" />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="-8dp"
+                android:background="@drawable/tool_icon_bg_emi"
+                android:contentDescription="@null"
+                android:padding="7dp"
+                android:src="@drawable/ic_tool_emi" />
             </LinearLayout>
 
             <ImageView
@@ -357,6 +366,38 @@
                         style="@style/ToolSubtitle"
                         android:text="@string/tool_cable_sub" />
                 </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/toolEmi"
+                    style="@style/ToolCard"
+                    android:layout_marginEnd="6dp">
+
+                    <ImageView
+                        style="@style/ToolIcon"
+                        android:background="@drawable/tool_icon_bg_emi"
+                        android:src="@drawable/ic_tool_emi" />
+
+                    <TextView
+                        style="@style/ToolTitle"
+                        android:text="@string/tool_emi" />
+
+                    <TextView
+                        style="@style/ToolSubtitle"
+                        android:text="@string/tool_emi_sub" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1" />
             </LinearLayout>
         </LinearLayout>
 

@@ -23,6 +23,7 @@ class HomeActivity : AppCompatActivity() {
         open(R.id.toolSerials, SerialListsActivity::class.java)
         open(R.id.toolPhotos, GalleryActivity::class.java)
         open(R.id.toolCalc, SolarCalcActivity::class.java)
+        open(R.id.toolEmi, EmiCalcActivity::class.java)
         open(R.id.toolShadow, ShadowCheckActivity::class.java)
         open(R.id.toolCable, CableCalcActivity::class.java)
 
