@@ -301,4 +301,6 @@ Tap “+ New list” to start scanning.</string>
     <string name="serial_name_required">Enter the customer or site name (at least 3 letters)</string>
     <string name="serial_name_exists">A list with this name already exists – add a place or date</string>
     <string name="whats_new_title">What’s new in version %1$s</string>
+    <string name="home_sales_open_hint">4 tools · tap to open</string>
+    <string name="home_sales_close_hint">Tap to hide</string>
 </resources>
