@@ -27,6 +27,24 @@ class HomeActivity : AppCompatActivity() {
         open(R.id.toolShadow, ShadowCheckActivity::class.java)
         open(R.id.toolCable, CableCalcActivity::class.java)
 
+        // Sales & Design: always closed when the app starts; tap the bar to show or hide its tools.
+        val salesTools = findViewById<View>(R.id.salesTools)
+        val salesBar = findViewById<View>(R.id.salesBar)
+        fun showSales(open: Boolean) {
+            salesTools.visibility = if (open) View.VISIBLE else View.GONE
+            findViewById<View>(R.id.salesIcons).visibility = if (open) View.GONE else View.VISIBLE
+            findViewById<View>(R.id.salesChevron).rotation = if (open) 180f else 0f
+            findViewById<TextView>(R.id.salesHint).setText(
+                if (open) R.string.home_sales_close_hint else R.string.home_sales_open_hint)
+        }
+        salesBar.setOnClickListener {
+            val open = salesTools.visibility != View.VISIBLE
+            showSales(open)
+            if (open) salesTools.post { salesTools.requestRectangleOnScreen(
+                android.graphics.Rect(0, 0, salesTools.width, salesTools.height), false) }
+        }
+        showSales(false)
+
         // Each number calls itself.
         findViewById<View>(R.id.callPhone1).setOnClickListener { dial(getString(R.string.company_phone)) }
         findViewById<View>(R.id.callPhone2).setOnClickListener { dial(getString(R.string.company_phone2)) }

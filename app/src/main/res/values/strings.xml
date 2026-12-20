@@ -329,4 +329,6 @@ Tap “+ New list” to start scanning.</string>
     <string name="emi_interest_short">interest %1$s</string>
     <string name="emi_note">Estimate on a reducing-balance loan; the bank decides the final rate, charges and EMI. When the subsidy is paid into the loan account, the EMI stays the same and the loan period becomes shorter.</string>
     <string name="emi_share_pdf">Share EMI sheet as PDF</string>
+    <string name="home_sales_open_hint">5 tools · tap to open</string>
+    <string name="home_sales_close_hint">Tap to hide</string>
 </resources>

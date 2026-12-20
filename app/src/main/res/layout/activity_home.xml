@@ -169,136 +169,236 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Category 2: sales & system design (plan & calculate) -->
-        <TextView
-            style="@style/ToolSection"
-            android:layout_marginTop="26dp"
-            android:text="@string/home_cat_design" />
-
-        <TextView
-            style="@style/ToolSectionSub"
-            android:text="@string/home_cat_design_sub" />
-
+        <!-- Category 2: sales & system design — closed when the app opens; tap the bar to show the tools -->
         <LinearLayout
+            android:id="@+id/salesBar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:orientation="horizontal">
+            android:layout_marginTop="22dp"
+            android:background="@drawable/sales_bar"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="64dp"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="10dp">
 
             <LinearLayout
-                android:id="@+id/toolCalc"
-                style="@style/ToolCard"
-                android:layout_marginEnd="6dp">
-
-                <ImageView
-                    style="@style/ToolIcon"
-                    android:background="@drawable/tool_icon_bg_calc"
-                    android:src="@drawable/ic_tool_calc" />
-
-                <TextView
-                    style="@style/ToolTitle"
-                    android:text="@string/tool_calc" />
-
-                <TextView
-                    style="@style/ToolSubtitle"
-                    android:text="@string/tool_calc_sub" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:id="@+id/toolEmi"
-                style="@style/ToolCard"
-                android:layout_marginStart="6dp">
-
-                <ImageView
-                    style="@style/ToolIcon"
-                    android:background="@drawable/tool_icon_bg_emi"
-                    android:src="@drawable/ic_tool_emi" />
-
-                <TextView
-                    style="@style/ToolTitle"
-                    android:text="@string/tool_emi" />
-
-                <TextView
-                    style="@style/ToolSubtitle"
-                    android:text="@string/tool_emi_sub" />
-            </LinearLayout>
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:orientation="horizontal">
-
-            <LinearLayout
-                android:id="@+id/toolShadow"
-                style="@style/ToolCard"
-                android:layout_marginEnd="6dp">
-
-                <ImageView
-                    style="@style/ToolIcon"
-                    android:background="@drawable/tool_icon_bg_sun"
-                    android:src="@drawable/ic_tool_sun" />
-
-                <TextView
-                    style="@style/ToolTitle"
-                    android:text="@string/tool_shadow" />
-
-                <TextView
-                    style="@style/ToolSubtitle"
-                    android:text="@string/tool_shadow_sub" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:id="@+id/toolTilt"
-                style="@style/ToolCard"
-                android:layout_marginStart="6dp">
-
-                <ImageView
-                    style="@style/ToolIcon"
-                    android:background="@drawable/tool_icon_bg_tilt"
-                    android:src="@drawable/ic_tool_tilt" />
-
-                <TextView
-                    style="@style/ToolTitle"
-                    android:text="@string/tool_tilt" />
-
-                <TextView
-                    style="@style/ToolSubtitle"
-                    android:text="@string/tool_tilt_sub" />
-            </LinearLayout>
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:orientation="horizontal">
-
-            <LinearLayout
-                android:id="@+id/toolCable"
-                style="@style/ToolCard"
-                android:layout_marginEnd="6dp">
-
-                <ImageView
-                    style="@style/ToolIcon"
-                    android:background="@drawable/tool_icon_bg_cable"
-                    android:src="@drawable/ic_tool_cable" />
-
-                <TextView
-                    style="@style/ToolTitle"
-                    android:text="@string/tool_cable" />
-
-                <TextView
-                    style="@style/ToolSubtitle"
-                    android:text="@string/tool_cable_sub" />
-            </LinearLayout>
-
-            <View
                 android:layout_width="0dp"
-                android:layout_height="1dp"
+                android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:layout_marginStart="6dp" />
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_cat_design"
+                    android:textColor="#FFD54F"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/salesHint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_sales_open_hint"
+                    android:textColor="#E6FFFFFF"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/salesIcons"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="10dp"
+                android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/tool_icon_bg_calc"
+                android:contentDescription="@null"
+                android:padding="7dp"
+                android:src="@drawable/ic_tool_calc" />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="-8dp"
+                android:background="@drawable/tool_icon_bg_sun"
+                android:contentDescription="@null"
+                android:padding="7dp"
+                android:src="@drawable/ic_tool_sun" />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="-8dp"
+                android:background="@drawable/tool_icon_bg_tilt"
+                android:contentDescription="@null"
+                android:padding="7dp"
+                android:src="@drawable/ic_tool_tilt" />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="-8dp"
+                android:background="@drawable/tool_icon_bg_cable"
+                android:contentDescription="@null"
+                android:padding="7dp"
+                android:src="@drawable/ic_tool_cable" />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="-8dp"
+                android:background="@drawable/tool_icon_bg_emi"
+                android:contentDescription="@null"
+                android:padding="7dp"
+                android:src="@drawable/ic_tool_emi" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/salesChevron"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:background="@drawable/chevron_bg"
+                android:contentDescription="@null"
+                android:padding="6dp"
+                android:src="@drawable/ic_chevron_down" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/salesTools"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/toolCalc"
+                    style="@style/ToolCard"
+                    android:layout_marginEnd="6dp">
+
+                    <ImageView
+                        style="@style/ToolIcon"
+                        android:background="@drawable/tool_icon_bg_calc"
+                        android:src="@drawable/ic_tool_calc" />
+
+                    <TextView
+                        style="@style/ToolTitle"
+                        android:text="@string/tool_calc" />
+
+                    <TextView
+                        style="@style/ToolSubtitle"
+                        android:text="@string/tool_calc_sub" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/toolShadow"
+                    style="@style/ToolCard"
+                    android:layout_marginStart="6dp">
+
+                    <ImageView
+                        style="@style/ToolIcon"
+                        android:background="@drawable/tool_icon_bg_sun"
+                        android:src="@drawable/ic_tool_sun" />
+
+                    <TextView
+                        style="@style/ToolTitle"
+                        android:text="@string/tool_shadow" />
+
+                    <TextView
+                        style="@style/ToolSubtitle"
+                        android:text="@string/tool_shadow_sub" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/toolTilt"
+                    style="@style/ToolCard"
+                    android:layout_marginEnd="6dp">
+
+                    <ImageView
+                        style="@style/ToolIcon"
+                        android:background="@drawable/tool_icon_bg_tilt"
+                        android:src="@drawable/ic_tool_tilt" />
+
+                    <TextView
+                        style="@style/ToolTitle"
+                        android:text="@string/tool_tilt" />
+
+                    <TextView
+                        style="@style/ToolSubtitle"
+                        android:text="@string/tool_tilt_sub" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/toolCable"
+                    style="@style/ToolCard"
+                    android:layout_marginStart="6dp">
+
+                    <ImageView
+                        style="@style/ToolIcon"
+                        android:background="@drawable/tool_icon_bg_cable"
+                        android:src="@drawable/ic_tool_cable" />
+
+                    <TextView
+                        style="@style/ToolTitle"
+                        android:text="@string/tool_cable" />
+
+                    <TextView
+                        style="@style/ToolSubtitle"
+                        android:text="@string/tool_cable_sub" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/toolEmi"
+                    style="@style/ToolCard"
+                    android:layout_marginEnd="6dp">
+
+                    <ImageView
+                        style="@style/ToolIcon"
+                        android:background="@drawable/tool_icon_bg_emi"
+                        android:src="@drawable/ic_tool_emi" />
+
+                    <TextView
+                        style="@style/ToolTitle"
+                        android:text="@string/tool_emi" />
+
+                    <TextView
+                        style="@style/ToolSubtitle"
+                        android:text="@string/tool_emi_sub" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1" />
+            </LinearLayout>
         </LinearLayout>
 
         <!-- Separator between the tools and the AVIP promotions -->
